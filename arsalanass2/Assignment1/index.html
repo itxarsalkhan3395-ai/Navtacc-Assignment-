@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Director Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #0c0c0c;
+            color: #fff;
+        }
+
+        /* NAVBAR */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px 60px;
+            align-items: center;
+        }
+
+        nav h1 {
+            font-size: 20px;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        nav button {
+            background: white;
+            color: black;
+            border: none;
+            padding: 8px 18px;
+            border-radius: 20px;
+            cursor: pointer;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            padding: 60px;
+            position: relative;
+        }
+
+        .hero-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .hero-text h2 {
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+
+        .hero-text h1 {
+            font-size: 70px;
+            line-height: 1;
+        }
+
+        .hero-text p {
+            margin: 20px 0;
+            max-width: 400px;
+        }
+
+        .hero-text button {
+            background: white;
+            color: black;
+            padding: 12px 20px;
+            border-radius: 30px;
+            border: none;
+            cursor: pointer;
+        }
+
+        /* IMAGE CIRCLE EFFECT */
+        .hero-image {
+            position: relative;
+        }
+
+        .hero-image img {
+            width: 350px;
+            border-radius: 10px;
+        }
+
+        .hero-image::before {
+            content: "";
+            position: absolute;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, #ff3c00, #000);
+            border-radius: 50%;
+            z-index: -1;
+            top: -20px;
+            left: -20px;
+        }
+
+        /* SERVICES */
+        .services {
+            display: flex;
+            justify-content: space-between;
+            padding: 30px 60px;
+            font-size: 14px;
+            opacity: 0.8;
+        }
+
+        /* ABOUT SECTION */
+        .about {
+            background: #f4f4f4;
+            color: black;
+            padding: 80px 60px;
+        }
+
+        .about-container {
+            display: flex;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .about img {
+            width: 300px;
+            border-radius: 10px;
+        }
+
+        .about-text h2 {
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+        .about-text p {
+            margin-bottom: 20px;
+            color: #444;
+        }
+
+        /* STATS */
+        .stats {
+            display: flex;
+            gap: 50px;
+            margin-top: 30px;
+        }
+
+        .stat h3 {
+            font-size: 28px;
+        }
+
+        .stat p {
+            font-size: 14px;
+            color: #666;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 900px) {
+
+            .hero-container,
+            .about-container {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero-text h1 {
+                font-size: 40px;
+            }
+
+            nav {
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <h1>Charlotte</h1>
+        <ul>
+            <li>About</li>
+            <li>Services</li>
+            <li>Works</li>
+            <li>Blogs</li>
+        </ul>
+        <button>Get in touch</button>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-container">
+
+            <div class="hero-text">
+                <h2>Hey! I Am</h2>
+                <h1>CREATIVE<br>DIRECTOR</h1>
+                <p>Portfolio of Charlotte – Visual designer crafting brands & experiences with bold simplicity.</p>
+                <button>Schedule a Free Call</button>
+            </div>
+
+            <div class="hero-image">
+                <img src="a-professional-young-man-with-neatly-styled-hair-wearing-a-light-blue-shirt-standing-with-arms-crossed-and-smiling-warmly-isolated-on-transparent-background-png.webp"
+                    alt="profile">
+            </div>
+
+        </div>
+
+        <div class="services">
+            <span>01 Web Design</span>
+            <span>02 Branding</span>
+            <span>03 SaaS Design</span>
+            <span>04 Ecommerce</span>
+            <span>05 Product Design</span>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about">
+        <div class="about-container">
+
+            <img src="a-professional-young-man-with-neatly-styled-hair-wearing-a-light-blue-shirt-standing-with-arms-crossed-and-smiling-warmly-isolated-on-transparent-background-png.webp" alt="about">
+
+            <div class="about-text">
+                <h2>Building brands that express quietly, grow naturally, and outlive fleeting trends.</h2>
+                <p>
+                    Crafting brand systems, art direction, and product stories with bold simplicity.
+                    The process is quiet and collaborative—strategy + craft + system.
+                </p>
+
+                <div class="stats">
+                    <div class="stat">
+                        <h3>75+</h3>
+                        <p>Projects Done</p>
+                    </div>
+
+                    <div class="stat">
+                        <h3>99%</h3>
+                        <p>Happy Clients</p>
+                    </div>
+
+                    <div class="stat">
+                        <h3>30+</h3>
+                        <p>Global Clients</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+</body>
+
+</html>

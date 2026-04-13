@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>JavaScript Tasks</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>JavaScript Tasks</h1>
+
+<!-- TASK 1 -->
+<div class="box">
+    <h2>Task 1: Your Name</h2>
+    <p id="task1"></p>
+</div>
+
+<!-- TASK 2 -->
+<div class="box">
+    <h2>Task 2: Greeting</h2>
+    <p id="2"></p>
+</div>
+
+<!-- TASK 3 -->
+<div class="box">
+    <h2>Task 3: Day</h2>
+    <p id="3"></p>
+</div>
+
+<!-- TASK 4 -->
+<div class="box">
+    <h2>Task 4: Months</h2>
+    <button onclick="showmonths()">Show Months</button>
+    <p id="4"></p>
+</div>
+
+<!-- TASK 5 -->
+<div class="box">
+    <h2>Task 5: Alert Button</h2>
+    <button id="alertbtn">Click Me</button>
+</div>
+
+<!-- TASK 6 (Calculator) -->
+<div class="box">
+    <h2>Task 6: Calculator</h2>
+
+    <input type="text" id="display" disabled>
+
+    <div class="buttons">
+        <button onclick="press('1')">1</button>
+        <button onclick="press('2')">2</button>
+        <button onclick="press('3')">3</button>
+        <button onclick="press('+')">+</button>
+
+        <button onclick="press('4')">4</button>
+        <button onclick="press('5')">5</button>
+        <button onclick="press('6')">6</button>
+        <button onclick="press('-')">-</button>
+
+        <button onclick="press('7')">7</button>
+        <button onclick="press('8')">8</button>
+        <button onclick="press('9')">9</button>
+        <button onclick="press('*')">*</button>
+
+        <button onclick="press('0')">0</button>
+        <button onclick="cleardisplay()">C</button>
+        <button onclick="calculate()">=</button>
+        <button onclick="press('/')">/</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
